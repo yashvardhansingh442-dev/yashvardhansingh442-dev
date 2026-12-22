@@ -140,6 +140,8 @@ Each pillar is learned by building. The rule I follow: I don't move to the next 
 
 <div align="center">
 
+![Yashvardhan Singh — Systems · AI · Robotics (build, document, contribute)](assets/terrain-banner.jpg)
+
 *"Build in public. Ship small, ship often."*
 
 </div>
