@@ -1,6 +1,6 @@
 <div align="center">
 
-![AVU // Engineering Lab: AI, Robotics, Systems, Open Source](assets/banner.svg)
+![Yashvardhan Singh — Systems · AI · Robotics](assets/banner.jpg)
 
 **Mechanical Engineering student building toward AI, Robotics and Systems Engineering.**
 *I learn by building, document the journey, and contribute to open source.*
