@@ -1,21 +1,21 @@
 <div align="center">
 
-![Yashvardhan Singh — Systems · AI · Robotics](assets/banner.jpg)
+![Yashvardhan Singh — Systems · AI · Robotics](assets/banner.png)
 
 **Mechanical Engineering student building toward AI, Robotics and Systems Engineering.**
 *I learn by building, document the journey, and contribute to open source.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yashvardhansingh442-dev)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Yash04_09)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/yashvardhansingh442)
-[![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://behance.net/avusingh)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yashvardhansingh442@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-0D0D0F?style=for-the-badge&logo=github&logoColor=FF6E28)](https://github.com/yashvardhansingh442-dev)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0D0D0F?style=for-the-badge&logo=leetcode&logoColor=FF6E28)](https://leetcode.com/Yash04_09)
+[![Codeforces](https://img.shields.io/badge/Codeforces-0D0D0F?style=for-the-badge&logo=codeforces&logoColor=FF6E28)](https://codeforces.com/profile/yashvardhansingh442)
+[![Behance](https://img.shields.io/badge/Behance-0D0D0F?style=for-the-badge&logo=behance&logoColor=FF6E28)](https://behance.net/avusingh)
+[![Email](https://img.shields.io/badge/Email-0D0D0F?style=for-the-badge&logo=gmail&logoColor=FF6E28)](mailto:yashvardhansingh442@gmail.com)
 
 </div>
 
 ---
 
-## 📌 About Me
+<img src="assets/h1.png" alt="About Me" width="100%">
 
 I'm a final-year Mechanical Engineering student at **ABES Engineering College (AKTU)**, based in **Noida, India**. My focus is the intersection of **Artificial Intelligence**, **Robotics** and **Systems Engineering**: understanding the physics and math of a system well enough to build it from scratch, in code and in CAD.
 
@@ -25,7 +25,7 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 
 ---
 
-## ⚡ At a Glance
+<img src="assets/h2.png" alt="At a Glance" width="100%">
 
 | | |
 | --- | --- |
@@ -39,7 +39,7 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 
 ---
 
-## 🚀 Featured Builds
+<img src="assets/h3.png" alt="Featured Builds" width="100%">
 
 | Build | What it is |
 | --- | --- |
@@ -51,7 +51,10 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 | 🔬 **Ultrasonic Testing Prototype** | Final-year major project on non-destructive testing: using ultrasonic waves to detect internal flaws in materials without damaging them. Built with a team of four (Arduino-based). |
 | 🎨 **[3D Portfolio](https://github.com/yashvardhansingh442-dev/3D-PORTFOLIO)** | Blender projects, product renders (such as **RED**, a 4K Cycles energy-drink shot) and the Python tools I write for them, such as a droplet generator that scatters water droplets over any mesh. Freelance work on [Behance](https://behance.net/avusingh) and Fiverr. |
 
-### 📂 Selected Repositories
+![Repository terrain: commits for MUFFIN, Abstract-algebra, Algebra, linear-algebra-playground, Python-deep-dive, LEETCODE_DSA, CODEFORCES_CP, deep-ml, TensorTonic-Solutions, 3D-PORTFOLIO, Git-Demo, Frontend-Lab](assets/repos.png)
+
+<details>
+<summary><b>Repository links and descriptions</b></summary>
 
 | Repository | Description |
 | --- | --- |
@@ -68,9 +71,11 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 | [`Git-Demo`](https://github.com/yashvardhansingh442-dev/Git-Demo) | "Git Mastery": an 8-bit RPG-themed Git & GitHub workflow guide with an interactive web app and worked lab modules. |
 | [`Frontend-Lab`](https://github.com/yashvardhansingh442-dev/Frontend-Lab) | HTML & CSS foundations, accessibility notes, and layout exercises (early stage). |
 
+</details>
+
 ---
 
-## 🧠 The Bigger Picture
+<img src="assets/h4.png" alt="The Bigger Picture" width="100%">
 
 ![Five-pillar architecture: Mathematics, Systems Engineering, Physics and Simulation, Cognitive Architecture, Founder Intelligence](assets/muffin-architecture.svg)
 
@@ -78,41 +83,41 @@ Each pillar is learned by building. The rule I follow: I don't move to the next 
 
 ---
 
-## 🛠️ Tech Stack
+<img src="assets/h5.png" alt="Tech Stack" width="100%">
 
 **Daily drivers**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-E4002B?style=flat-square)
+![Python](https://img.shields.io/badge/Python-0D0D0F?style=flat-square&logo=python&logoColor=FF6E28)
+![C++](https://img.shields.io/badge/C++-0D0D0F?style=flat-square&logo=cplusplus&logoColor=FF6E28)
+![Git](https://img.shields.io/badge/Git-0D0D0F?style=flat-square&logo=git&logoColor=FF6E28)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0D0D0F?style=flat-square&logo=githubactions&logoColor=FF6E28)
+![VS Code](https://img.shields.io/badge/VS_Code-0D0D0F?style=flat-square)
+![Blender](https://img.shields.io/badge/Blender-0D0D0F?style=flat-square&logo=blender&logoColor=FF6E28)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-0D0D0F?style=flat-square)
 
 **Libraries**
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-0D0D0F?style=flat-square&logo=numpy&logoColor=FF6E28)
+![SciPy](https://img.shields.io/badge/SciPy-0D0D0F?style=flat-square&logo=scipy&logoColor=FF6E28)
+![Pandas](https://img.shields.io/badge/Pandas-0D0D0F?style=flat-square&logo=pandas&logoColor=FF6E28)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0D0D0F?style=flat-square)
 
 **Also worked with**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square&logo=autodesk&logoColor=white)
-![Fusion 360](https://img.shields.io/badge/Fusion_360-F26722?style=flat-square&logo=autodesk&logoColor=white)
-![Cinema 4D](https://img.shields.io/badge/Cinema_4D-011A6A?style=flat-square)
-![Houdini](https://img.shields.io/badge/Houdini-FF4713?style=flat-square&logo=houdini&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+![Java](https://img.shields.io/badge/Java-0D0D0F?style=flat-square&logo=openjdk&logoColor=FF6E28)
+![AutoCAD](https://img.shields.io/badge/AutoCAD-0D0D0F?style=flat-square&logo=autodesk&logoColor=FF6E28)
+![Fusion 360](https://img.shields.io/badge/Fusion_360-0D0D0F?style=flat-square&logo=autodesk&logoColor=FF6E28)
+![Cinema 4D](https://img.shields.io/badge/Cinema_4D-0D0D0F?style=flat-square)
+![Houdini](https://img.shields.io/badge/Houdini-0D0D0F?style=flat-square&logo=houdini&logoColor=FF6E28)
+![Unity](https://img.shields.io/badge/Unity-0D0D0F?style=flat-square&logo=unity&logoColor=FF6E28)
+![Arduino](https://img.shields.io/badge/Arduino-0D0D0F?style=flat-square&logo=arduino&logoColor=FF6E28)
+![Figma](https://img.shields.io/badge/Figma-0D0D0F?style=flat-square&logo=figma&logoColor=FF6E28)
+![Obsidian](https://img.shields.io/badge/Obsidian-0D0D0F?style=flat-square&logo=obsidian&logoColor=FF6E28)
+![LaTeX](https://img.shields.io/badge/LaTeX-0D0D0F?style=flat-square&logo=latex&logoColor=FF6E28)
 
 ---
 
-## 🎯 Currently Building
+<img src="assets/h6.png" alt="Currently Building" width="100%">
 
 - [x] **First open-source PR merged**: [Xenon #134](https://github.com/xianyu-sheng/Xenon/pull/134)
 - [x] **MUFFIN v0.1**: tested safety-and-memory runtime prototype for AI agents
@@ -126,7 +131,7 @@ Each pillar is learned by building. The rule I follow: I don't move to the next 
 
 ---
 
-## 🌐 Connect
+<img src="assets/h7.png" alt="Connect" width="100%">
 
 | Platform | Best for |
 | --- | --- |
@@ -138,9 +143,9 @@ Each pillar is learned by building. The rule I follow: I don't move to the next 
 
 ---
 
-<div align="center">
+![Terrain: AI, Robotics, Systems](assets/terrain-footer.jpg)
 
-![Yashvardhan Singh — Systems · AI · Robotics (build, document, contribute)](assets/terrain-banner.jpg)
+<div align="center">
 
 *"Build in public. Ship small, ship often."*
 
