@@ -19,7 +19,7 @@
 
 I'm a final-year Mechanical Engineering student at **ABES Engineering College (AKTU)**, based in **Noida, India**. My focus is the intersection of **Artificial Intelligence**, **Robotics** and **Systems Engineering**: understanding the physics and math of a system well enough to build it from scratch, in code and in CAD.
 
-My long-term goal is to build a humanoid robotics and AGI-focused company. Right now that means three things: shipping small, tested Python projects ([MUFFIN](https://github.com/yashvardhansingh442-dev/MUFFIN), [ALGEBRA-](https://github.com/yashvardhansingh442-dev/ALGEBRA-)), building the math foundation behind them, and practicing competitive programming.
+My long-term goal is to build a humanoid robotics and AGI-focused company. Right now that means three things: shipping small, tested Python & polyglot projects ([MUFFIN](https://github.com/yashvardhansingh442-dev/MUFFIN), [Abstract-algebra](https://github.com/yashvardhansingh442-dev/Abstract-algebra), [Algebra](https://github.com/yashvardhansingh442-dev/Algebra)), building the math foundation behind them, and practicing competitive programming.
 
 I'm currently open to **remote internships** in AI, robotics, Python and systems work, as well as 3D visualization and animation projects.
 
@@ -44,7 +44,8 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 | Build | What it is |
 | --- | --- |
 | 🧁 **[MUFFIN](https://github.com/yashvardhansingh442-dev/MUFFIN)** | A small Python library that sits between an AI agent and the real world: the agent can only *ask* to act, and MUFFIN checks the rules, allows or blocks each request, and keeps a record. About 1,600 lines, zero runtime dependencies, 183 tests at 87% coverage, CI. Early-stage prototype; the larger platform is a design goal, not shipped. |
-| 🧮 **[ALGEBRA-](https://github.com/yashvardhansingh442-dev/ALGEBRA-)** | A free algebra curriculum (6 modules, 90 solved practice problems), a practice-problem generator with exact answer checking, and a CLI. Standard library only, 124 tests, `ruff` and `mypy --strict`, CI. The first module of the math pillar behind my long-term project. |
+| 🧮 **[Algebra](https://github.com/yashvardhansingh442-dev/Algebra)** | A free algebra curriculum (6 modules, 90 solved practice problems), a practice-problem generator with exact answer checking, and a CLI. Standard library only, 124 tests, `ruff` and `mypy --strict`, CI. The first module of the math pillar behind my long-term project. |
+| 🔷 **[Abstract Algebra](https://github.com/yashvardhansingh442-dev/Abstract-algebra)** | Polyglot deep-dive into groups, rings, fields, and $S_n$ across Python, Rust, C++20, and TypeScript, plus machine-checked group theory proofs in Lean 4—all verified in a 5-language CI pipeline. |
 | 📐 **[Linear Algebra Playground](https://github.com/yashvardhansingh442-dev/linear-algebra-playground)** | Matrix multiplication, determinants, Gaussian elimination, matrix inverse and eigenvalues, written in plain Python and checked against NumPy and SciPy. Follows Gilbert Strang's MIT 18.06. |
 | 🔧 **[Xenon](https://github.com/xianyu-sheng/Xenon)** | First open-source contribution. Solved [issue #85](https://github.com/xianyu-sheng/Xenon/issues/85) (learning routing preferences from user overrides). [PR #134](https://github.com/xianyu-sheng/Xenon/pull/134) merged. |
 | 🔬 **Ultrasonic Testing Prototype** | Final-year major project on non-destructive testing: using ultrasonic waves to detect internal flaws in materials without damaging them. Built with a team of four (Arduino-based). |
@@ -55,14 +56,15 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 | Repository | Description |
 | --- | --- |
 | [`MUFFIN`](https://github.com/yashvardhansingh442-dev/MUFFIN) | Safety-and-memory runtime for AI agents. Rule checks, allow/block decisions and an audit record. |
-| [`ALGEBRA-`](https://github.com/yashvardhansingh442-dev/ALGEBRA-) | Algebra curriculum, exact-checking practice generator and CLI. Zero runtime dependencies. |
+| [`Abstract-algebra`](https://github.com/yashvardhansingh442-dev/Abstract-algebra) | Polyglot abstract algebra in Python, Rust, C++20, TypeScript, and Lean 4 formal proofs with 5-language CI. |
+| [`Algebra`](https://github.com/yashvardhansingh442-dev/Algebra) | Algebra curriculum, exact-checking practice generator and CLI. Zero runtime dependencies. |
 | [`linear-algebra-playground`](https://github.com/yashvardhansingh442-dev/linear-algebra-playground) | Core linear algebra built by hand in pure Python (no NumPy in the library code) and verified against NumPy and SciPy, following Gilbert Strang's MIT 18.06. |
-| [`python-deep-dive`](https://github.com/yashvardhansingh442-dev/python-deep-dive) | Learning Python in public, from the basics toward internals: 15 topic notes, about 40 experiment scripts (Python, NumPy, linear algebra), a NumPy spending-tracker project and a typed, tested package with CI. |
+| [`Python-deep-dive`](https://github.com/yashvardhansingh442-dev/Python-deep-dive) | Learning Python in public, from the basics toward internals: topic notes, experiment scripts (Python, NumPy, linear algebra), a NumPy spending-tracker project and a typed, tested package (`pydeep`) with CI. |
 | [`LEETCODE_DSA`](https://github.com/yashvardhansingh442-dev/LEETCODE_DSA) | DSA problems solved in Python/C++, tracking patterns, approaches and progress. |
 | [`CODEFORCES_CP`](https://github.com/yashvardhansingh442-dev/CODEFORCES_CP) | Public log of my Codeforces journey in Python (started October 2026): solutions with the key idea in each header, plus an upsolve log of contest misses. |
 | [`3D-PORTFOLIO`](https://github.com/yashvardhansingh442-dev/3D-PORTFOLIO) | Blender projects, reusable Python tools and process breakdowns. |
-| [`Git-Demo`](https://github.com/yashvardhansingh442-dev/Git-Demo) | "Git Mastery": ten Git & GitHub workflow topics written as worked examples, being filled in one at a time (merge vs rebase is finished). |
-| [`Java-simplified`](https://github.com/yashvardhansingh442-dev/Java-simplified) · [`Frontend-Lab`](https://github.com/yashvardhansingh442-dev/Frontend-Lab) · [`Backend-Lab`](https://github.com/yashvardhansingh442-dev/Backend-Lab) | Learning paths in progress: Java internals (JVM, concurrency, collections), frontend engineering, and backend engineering with Python. Early stage, with projects still to come. |
+| [`Git-Demo`](https://github.com/yashvardhansingh442-dev/Git-Demo) | "Git Mastery": an 8-bit RPG-themed Git & GitHub workflow guide with an interactive web app and worked lab modules. |
+| [`Frontend-Lab`](https://github.com/yashvardhansingh442-dev/Frontend-Lab) | HTML & CSS foundations, accessibility notes, and layout exercises (early stage). |
 
 ---
 
@@ -70,7 +72,7 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 
 ![Five-pillar architecture: Mathematics, Systems Engineering, Physics and Simulation, Cognitive Architecture, Founder Intelligence](assets/muffin-architecture.svg)
 
-Each pillar is learned by building. The rule I follow: I don't move to the next topic until the current one is implemented in code. Algebra comes first, and [ALGEBRA-](https://github.com/yashvardhansingh442-dev/ALGEBRA-) is that first module.
+Each pillar is learned by building. The rule I follow: I don't move to the next topic until the current one is implemented in code. Algebra comes first, and [Algebra](https://github.com/yashvardhansingh442-dev/Algebra) is that first module.
 
 ---
 
@@ -112,7 +114,8 @@ Each pillar is learned by building. The rule I follow: I don't move to the next 
 
 - [x] **First open-source PR merged**: [Xenon #134](https://github.com/xianyu-sheng/Xenon/pull/134)
 - [x] **MUFFIN v0.1**: tested safety-and-memory runtime prototype for AI agents
-- [ ] **ALGEBRA-**: building the exact symbolic engine (planned) on top of the finished curriculum and generator
+- [ ] **Algebra**: building the exact symbolic engine (planned) on top of the finished curriculum and generator
+- [ ] **Abstract-algebra**: expanding polyglot implementations (Python, Rust, C++20, TypeScript) and Lean 4 proofs
 - [ ] **Math foundation**: working through Strang's *Linear Algebra* and Thomas' *Calculus*, with code for each topic
 - [ ] **Competitive programming**: Codeforces in Python, moving to C++, with every miss logged and upsolved
 - [ ] **DSA**: daily problem solving on [LeetCode](https://leetcode.com/Yash04_09)
