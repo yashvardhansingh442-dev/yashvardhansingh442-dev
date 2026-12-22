@@ -62,6 +62,8 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 | [`Python-deep-dive`](https://github.com/yashvardhansingh442-dev/Python-deep-dive) | Learning Python in public, from the basics toward internals: topic notes, experiment scripts (Python, NumPy, linear algebra), a NumPy spending-tracker project and a typed, tested package (`pydeep`) with CI. |
 | [`LEETCODE_DSA`](https://github.com/yashvardhansingh442-dev/LEETCODE_DSA) | DSA problems solved in Python/C++, tracking patterns, approaches and progress. |
 | [`CODEFORCES_CP`](https://github.com/yashvardhansingh442-dev/CODEFORCES_CP) | Public log of my Codeforces journey in Python (started October 2026): solutions with the key idea in each header, plus an upsolve log of contest misses. |
+| [`deep-ml`](https://github.com/yashvardhansingh442-dev/deep-ml) | ML and deep-learning fundamentals implemented from scratch in Python and NumPy. |
+| [`TensorTonic-Solutions`](https://github.com/yashvardhansingh442-dev/TensorTonic-Solutions) | Tensor and numerical computing problem solutions in Python. |
 | [`3D-PORTFOLIO`](https://github.com/yashvardhansingh442-dev/3D-PORTFOLIO) | Blender projects, reusable Python tools and process breakdowns. |
 | [`Git-Demo`](https://github.com/yashvardhansingh442-dev/Git-Demo) | "Git Mastery": an 8-bit RPG-themed Git & GitHub workflow guide with an interactive web app and worked lab modules. |
 | [`Frontend-Lab`](https://github.com/yashvardhansingh442-dev/Frontend-Lab) | HTML & CSS foundations, accessibility notes, and layout exercises (early stage). |
@@ -84,23 +86,23 @@ Each pillar is learned by building. The rule I follow: I don't move to the next 
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-E4002B?style=flat-square&logo=dassaultsystemes&logoColor=white)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-E4002B?style=flat-square)
 
 **Libraries**
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
 
 **Also worked with**
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square&logo=autodesk&logoColor=white)
 ![Fusion 360](https://img.shields.io/badge/Fusion_360-F26722?style=flat-square&logo=autodesk&logoColor=white)
-![Cinema 4D](https://img.shields.io/badge/Cinema_4D-011A6A?style=flat-square&logo=cinema4d&logoColor=white)
+![Cinema 4D](https://img.shields.io/badge/Cinema_4D-011A6A?style=flat-square)
 ![Houdini](https://img.shields.io/badge/Houdini-FF4713?style=flat-square&logo=houdini&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
