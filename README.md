@@ -15,7 +15,7 @@
 
 ---
 
-<img src="assets/h1.png" alt="About Me" width="100%">
+<img src="assets/header-about-me.png" alt="About Me" width="100%">
 
 I'm a final-year Mechanical Engineering student at **ABES Engineering College (AKTU)**, based in **Noida, India**. My focus is the intersection of **Artificial Intelligence**, **Robotics** and **Systems Engineering**: understanding the physics and math of a system well enough to build it from scratch, in code and in CAD.
 
@@ -25,7 +25,7 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 
 ---
 
-<img src="assets/h2.png" alt="At a Glance" width="100%">
+<img src="assets/header-at-a-glance.png" alt="At a Glance" width="100%">
 
 | | |
 | --- | --- |
@@ -39,7 +39,7 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 
 ---
 
-<img src="assets/h3.png" alt="Featured Builds" width="100%">
+<img src="assets/header-featured-builds.png" alt="Featured Builds" width="100%">
 
 | Build | What it is |
 | --- | --- |
@@ -75,7 +75,7 @@ I'm currently open to **remote internships** in AI, robotics, Python and systems
 
 ---
 
-<img src="assets/h4.png" alt="The Bigger Picture" width="100%">
+<img src="assets/header-the-bigger-picture.png" alt="The Bigger Picture" width="100%">
 
 ![Five-pillar architecture: Mathematics, Systems Engineering, Physics and Simulation, Cognitive Architecture, Founder Intelligence](assets/muffin-architecture.svg)
 
@@ -83,7 +83,7 @@ Each pillar is learned by building. The rule I follow: I don't move to the next 
 
 ---
 
-<img src="assets/h5.png" alt="Tech Stack" width="100%">
+<img src="assets/header-tech-stack.png" alt="Tech Stack" width="100%">
 
 **Daily drivers**
 
@@ -117,7 +117,7 @@ Each pillar is learned by building. The rule I follow: I don't move to the next 
 
 ---
 
-<img src="assets/h6.png" alt="Currently Building" width="100%">
+<img src="assets/header-currently-building.png" alt="Currently Building" width="100%">
 
 - [x] **First open-source PR merged**: [Xenon #134](https://github.com/xianyu-sheng/Xenon/pull/134)
 - [x] **MUFFIN v0.1**: tested safety-and-memory runtime prototype for AI agents
@@ -131,7 +131,7 @@ Each pillar is learned by building. The rule I follow: I don't move to the next 
 
 ---
 
-<img src="assets/h7.png" alt="Connect" width="100%">
+<img src="assets/header-connect.png" alt="Connect" width="100%">
 
 | Platform | Best for |
 | --- | --- |
